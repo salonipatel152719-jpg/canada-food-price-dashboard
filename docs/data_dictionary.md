@@ -1,0 +1,33 @@
+# Data Dictionary
+
+## avg_prices
+Source: Statistics Canada, Table 18-10-0245-01 (monthly average retail prices).
+Used to compare price levels across provinces in the same month, not to measure inflation.
+
+| Column | Description |
+|---|---|
+| date | First day of the reference month |
+| geo | Canada or one of the 10 provinces |
+| product | Product and package size, as named by Statistics Canada |
+| price | Average retail price in dollars |
+
+Products (13): Apples (per kg), Bananas (per kg), Block cheese (500 g), Brown rice (900 g),
+Butter (454 g), Eggs (1 dozen), Ground beef (per kg), Milk (2 litres), Potatoes (per kg),
+White bread (675 g), White rice (2 kg), Whole chicken (per kg), Yogurt (500 g).
+
+## cpi
+Source: Statistics Canada, Table 18-10-0004-01 (Consumer Price Index, monthly).
+Used to measure inflation over time.
+
+| Column | Description |
+|---|---|
+| date | First day of the reference month |
+| geo | Canada or one of the 10 provinces |
+| category | CPI product group (for example Food, All-items) |
+| cpi | Consumer Price Index value (2002 = 100) |
+
+## Cleaning rules
+- Kept Canada and the 10 provinces. Removed territory cities and other urban centres.
+- Dropped rows with no reported value (flagged `..`) and zero or negative values.
+- Removed the Gasoline group, because the project is about food.
+- Dates converted to the first day of each month.
