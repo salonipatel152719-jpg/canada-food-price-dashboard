@@ -31,3 +31,10 @@ Used to measure inflation over time.
 - Dropped rows with no reported value (flagged `..`) and zero or negative values.
 - Removed the Gasoline group, because the project is about food.
 - Dates converted to the first day of each month.
+
+## Database
+The cleaned tables are loaded into `data/food.db` (SQLite) as `avg_prices` and `cpi`.
+`sql/queries.sql` contains six analysis queries: latest prices by province, cheapest
+and most expensive province per product, 12-month food inflation by province and
+month, latest food inflation ranking, the food vs all-items inflation gap, and price
+change by category since January 2019.
