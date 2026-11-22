@@ -38,3 +38,15 @@ The cleaned tables are loaded into `data/food.db` (SQLite) as `avg_prices` and `
 and most expensive province per product, 12-month food inflation by province and
 month, latest food inflation ranking, the food vs all-items inflation gap, and price
 change by category since January 2019.
+
+## Power BI measures
+| Measure | Definition |
+|---|---|
+| Food Inflation % | 12-month change in the Food CPI |
+| All-items Inflation % | 12-month change in the All-items CPI |
+| Food vs All-items Gap | Food Inflation % minus All-items Inflation % |
+| Latest Food Inflation % | Food Inflation % in the latest month in the data |
+| Latest All-items Inflation % | All-items Inflation % in the latest month |
+| Latest Gap | Latest Food Inflation % minus Latest All-items Inflation % |
+| Latest Avg Price | Average price in the latest month |
+| CPI Change Since Jan 2019 | Percent change in the CPI from January 2019 to the latest month |
